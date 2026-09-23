@@ -29,5 +29,6 @@
 ## Final checklist
 
 - [ ] 관련 없는 변경을 포함하지 않았습니다.
+- [ ] 브랜치 커밋과 PR 제목이 Commit convention을 따르고, Merge commit 제목에 PR 번호를 포함합니다.
 - [ ] Secret, 개인정보, 운영 데이터를 커밋하지 않았습니다.
 - [ ] 필요한 후속 작업을 Issue로 남겼습니다.

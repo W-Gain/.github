@@ -8,6 +8,7 @@ W-Gain의 활성 프로젝트는 다음 최소 기준을 목표로 합니다.
 - 에이전트 작업 범위와 검증 명령을 담은 `AGENTS.md`
 - Pull Request에서 실행되는 테스트 또는 정적 검사
 - `main` 직접 변경을 제한하는 Pull Request 중심 흐름
+- [`CONTRIBUTING.md`](../CONTRIBUTING.md)의 Commit convention과 Merge commit 기본 규칙 적용
 - Secret과 운영 설정을 코드에서 분리하는 방법
 - 배포 프로젝트의 Health check와 Rollback 절차
 
